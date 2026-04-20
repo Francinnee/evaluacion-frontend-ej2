@@ -1,0 +1,189 @@
+/*reset*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.navbar-nav{
+    display: flex;
+    gap: 20px;
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+
+
+}
+
+.navbar-brand{
+    color: lightcoral;
+    margin-right: 150px;
+    margin-left: 50px;
+    font-family: "Forum", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 45px;
+
+
+}
+
+.carousel-inner{
+    max-height: 40rem;
+}
+
+h1{
+    font-weight: 400;
+    color: lightcoral;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    margin-left: 70px;
+    margin-top: 50px;
+
+}
+
+.contenedorp{
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+}
+
+.contenido{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 30px;
+    margin-left: 70px;
+    height: auto;
+    width: auto;  
+    font-size: 27px;
+}
+
+.woman{
+    height: 350px;
+    width: 665px;
+    margin: 50px;
+    margin-right: 95px;
+    margin-bottom: 50px ;
+}
+
+.productos{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 30px;
+    margin-right: 95px;
+    font-size: 27px;
+    margin-left: 30px;
+}
+
+.producto1{
+    position: relative;
+    top: 5px;
+    left: 10px;
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+    margin-left: 55px;
+}
+.producto2{
+    position: relative;
+    top: 75px;
+    left: 10px;
+    height: 300px;
+    width: 300px;
+    margin: 10px
+}
+.producto3{
+    position: relative;
+    top: 115px;
+    left: 10px;
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+
+
+
+footer, .footer-titulo{
+    display: flex;
+    flex-direction: column;
+    font-family: "Forum", serif;
+    font-style: normal;
+    font-size: 20px;
+    background-color: whitesmoke;
+    color: lightcoral;
+    margin-left: 70px;
+    
+}
+.elementos, .uno{
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    list-style: none;
+    gap: 150px;
+}
+
+/*FORMULARIO LINK CONTACTO*/
+
+.formulario-container{
+    background-color: #FFE8E7;
+    display: flex;
+    flex-direction: column;
+    font-family: "Forum", serif;
+    font-style: normal;
+    font-size: 25px;
+    align-items: center;
+    
+
+    
+}
+
+.controles{
+    font-family: "Forum", serif;
+    font-style: normal;
+    font-size: 20px;
+    margin-left: 100px;
+    height: 750px;
+    width: 600px;
+}
+
+/*CARTAS DE PRODUCTOS*/
+
+.containerproduct{
+    display: flex;
+    flex-direction: column;
+    margin: 70px;
+    margin-left: 70px;
+    align-items: center;
+}
+
+.cartas1, .cartas2{
+    display: flex;
+    flex-direction: row;
+    font-size: 18px;
+    margin: 40px;
+    align-items: center;
+    gap: 50px;
+}
+
+
+.card-img-top{
+    height: 286px ;
+    width: 280px;
+}
+
+.btn-outline-primary, .btn-outline-success{
+    color: lightcoral;
+    border-color: lightcoral;
+}
